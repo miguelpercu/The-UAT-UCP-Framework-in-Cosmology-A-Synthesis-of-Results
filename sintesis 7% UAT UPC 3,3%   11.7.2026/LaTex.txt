@@ -1,0 +1,295 @@
+\documentclass[11pt,a4paper]{article}
+
+% Paquetes
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{float}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue
+}
+
+\title{\textbf{The UAT/UCP Framework in Cosmology:}\\[0.2cm]
+\large A Synthesis of Results\\
+Hubble Tension, Cosmological Constant, Causal Membrane Dynamics,\\
+and Falsifiable Predictions}
+
+\author{
+    Miguel \'Angel Percudani\\
+    \small Independent Researcher, Puan, Buenos Aires, Argentina\\
+    \small \texttt{miguel\_percudani@yahoo.com.ar}\\[0.2cm]
+    \small ORCID: 0009-0007-1748-3212
+}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present a unified synthesis of the UAT/UCP (Unified Applicable Time / Unified Causal Principle) framework and its results in cosmology. The framework introduces a single free parameter —the 7\% thermal calibration margin ($\phi_*/\eta = 0.07$)— from which all other constants are derived: the quantum braking factor ($k_{\text{early}} = 0.967$), the Ivancho limit ($\kappa_{\text{crit}} = 4.978$), the causal overflow ($\varepsilon = 3.3\%$), and the force metric ($R_{\text{geom}} = 0.2791$). We show that the framework resolves the Hubble tension by reducing the effective density of matter and radiation in the early universe, yielding $H_0 = 73.0$ km/s/Mpc and a sound horizon $r_d \approx 141$ Mpc. The vacuum energy density is derived as $\Lambda = E_{\text{Planck}} \times \kappa_{\text{crit}}^{\varphi/2 + 3/4} = 2.50 \times 10^{-122} \, M_{\text{Pl}}^4$, matching Planck 2018 within $\sim 1.2\%$. The dynamic extension —causal membrane dynamics— reveals that the universe operates on a truncated phase cycle of $348.12^\circ$, expending $3.3\%$ of its energy per cycle to sustain expansion. A Monte Carlo simulation with $10{,}000$ iterations validates the non-random nature of the force metric ($p < 0.001$). We present the full set of falsifiable predictions and explicitly acknowledge the framework's limitations. The UAT/UCP framework is a phenomenological model under development, not a validated theory. Its value lies in the internal consistency of its constants and the specificity of its testable predictions.
+\end{abstract}
+
+%=====================================================================
+\section{Introduction}
+%=====================================================================
+
+Modern cosmology faces two profound challenges. The first is the Hubble tension: the $4.9\sigma$ discrepancy between early-universe measurements of the expansion rate ($H_0 \approx 67.4$ km/s/Mpc from Planck CMB data) and late-universe measurements ($H_0 \approx 73.0$ km/s/Mpc from SH0ES Cepheid-calibrated supernovae) \cite{planck2018, riess2022}. The second is the cosmological constant problem: the $10^{122}$ discrepancy between the predicted vacuum energy density from quantum field theory and the observed dark energy density.
+
+The UAT/UCP framework \cite{uat, ucp} addresses both challenges through a single mechanism: the quantum brake. The universe, in this model, does not expand at the full rate predicted by General Relativity. A small fraction of its energy —the causal overflow ($\varepsilon = 3.3\%$)— is continuously expended to sustain expansion against gravitational collapse. This expenditure modifies the early-universe expansion rate, shortening the sound horizon and reconciling the two measurements of $H_0$. The same mechanism, operating over cosmic history, yields the observed vacuum energy density.
+
+This document provides a unified synthesis of the UAT/UCP framework and its results. It is intended as a reference for researchers who wish to understand the full logical chain, from the foundational postulates to the falsifiable predictions.
+
+%=====================================================================
+\section{Foundations: Constants and Parameters}
+%=====================================================================
+
+\subsection{The Single Free Parameter}
+
+The UAT/UCP framework contains exactly one free parameter: the thermal calibration margin $\phi_*/\eta = 0.07$ ($7\%$). This value is constrained by the observed existence of cosmic structures: a margin of $0\%$ would yield a sterile, structureless universe ($\Lambda = 0$), while margins exceeding $\sim 20\%$ would produce runaway acceleration preventing galaxy formation \cite{seven_percent}. The 7\% value is inferred from three independent observational scales: the Hubble tension ($\sim 8.4\%$), LIGO calibration uncertainty (4--7\%), and pipeline fluctuation residuals ($\sim 6.6\%$). Its average is $\sim 7.3\%$.
+
+A systematic numerical search has confirmed that $0.07$ does not emerge from simple algebraic combinations of the fundamental constants $\varphi$, $\pi$, $e$, or $\eta$ \cite{seven_percent}. It is a genuine empirical input.
+
+\subsection{Derived Constants}
+
+From the single free parameter, all other constants follow through a chain of exact relationships:
+
+\begin{table}[H]
+    \centering
+    \caption{Fundamental constants of the UAT/UCP framework. All are derived from $\phi_*/\eta = 0.07$ and the UAT Lagrangian.}
+    \begin{tabular}{l c l}
+        \toprule
+        \textbf{Constant} & \textbf{Value} & \textbf{Derivation} \\
+        \midrule
+        Ivancho limit ($\eta$) & $4.978$ & Metric buffer saturation \\
+        Thermal field ($\phi_*$) & $0.34846$ & $\phi_* = 0.07\,\eta$ \\
+        Non-minimal coupling ($\xi$) & $-0.2810$ & $\xi = (1-1/k_{\text{early}})/\phi_*^2$ \\
+        Self-coupling ($\lambda$) & $3.08 \times 10^{-112}$ & $\lambda = -\xi R_c / (2\eta^2)$ \\
+        Quantum brake ($k_{\text{early}}$) & $0.967$ & $k_{\text{early}} = 1/(1-\xi\phi_*^2)$ \\
+        Causal overflow ($\varepsilon$) & $0.0330$ ($3.3\%$) & $\varepsilon = 1 - k_{\text{early}}$ \\
+        Force metric ($R_{\text{geom}}$) & $0.279182$ & $R(8, 43.515^\circ)$ \\
+        Causal coherence ($\kappa_{\text{crit}}$) & $10^{-78}$ & Bekenstein bound \\
+        Spectral dimension & $\varphi/2 = 0.809017$ & 8-phase coherence matrix + LQG \\
+        Thermal offset & $3/4 = 0.750000$ & Quadratic potential scaling \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+%=====================================================================
+\section{Cosmological Results}
+%=====================================================================
+
+\subsection{Resolution of the Hubble Tension}
+
+The quantum brake modifies the effective Friedmann equation in the early universe:
+
+\begin{equation}
+    H^2(z) = H_0^2 \left[ k_{\text{early}} \, \Omega_m (1+z)^3 + k_{\text{early}} \, \Omega_r (1+z)^4 + \Omega_\Lambda \right]
+\end{equation}
+
+With $k_{\text{early}} = 0.967$, the effective density of matter and radiation is reduced by $3.3\%$ for $z \gg 1$. This shortens the sound horizon from the Planck value $r_d = 147.09$ Mpc to $r_d \approx 141$ Mpc, reconciling the CMB-inferred $H_0$ with the local measurement.
+
+\subsection{BAO Validation}
+
+The UAT model has been tested against BAO data from BOSS, eBOSS, and DESI \cite{desi2024}. Table \ref{tab:bao} presents the results.
+
+\begin{table}[H]
+    \centering
+    \caption{$\chi^2$ comparison between $\Lambda$CDM and UAT against BAO data.}
+    \label{tab:bao}
+    \begin{tabular}{l c c c c}
+        \toprule
+        \textbf{Model} & $H_0$ (km/s/Mpc) & $r_d$ (Mpc) & $\chi^2$ & $\Delta\chi^2$ vs.\ $\Lambda$CDM \\
+        \midrule
+        $\Lambda$CDM (Planck) & $67.36$ & $147.09$ & $87.09$ & — \\
+        $\Lambda$CDM (SH0ES) & $73.00$ & $147.09$ & $72.75$ & $-14.34$ \\
+        \textbf{UAT} & $\mathbf{73.00}$ & $\mathbf{141.00}$ & $\mathbf{48.68}$ & $\mathbf{+38.41}$ \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+The UAT model yields a $\chi^2$ significantly lower than both $\Lambda$CDM variants, indicating superior fit to the BAO data while maintaining consistency with the local $H_0$ measurement.
+
+\subsection{The Cosmological Constant}
+
+The vacuum energy density is derived from the three pillars of the framework \cite{cosmological_constant}:
+
+\begin{equation}
+    \boxed{\Lambda = E_{\text{Planck}} \times \kappa_{\text{crit}}^{\varphi/2 + 3/4} = 2.50 \times 10^{-122} \, M_{\text{Pl}}^4}
+\end{equation}
+
+This matches the observed value (Planck 2018: $2.47 \pm 0.03 \times 10^{-122} \, M_{\text{Pl}}^4$) to within $\sim 1.2\%$. The derivation uses no free parameters beyond the three pillars and the Bekenstein bound.
+
+%=====================================================================
+\section{Causal Membrane Dynamics}
+%=====================================================================
+
+\subsection{The Cyclic Moment Equation}
+
+The static vacuum structure is complemented by a dynamic description: the accumulation of moment in the causal membrane over an operational cycle \cite{membrane}:
+
+\begin{equation}
+    \boxed{M_p = \oint \frac{\Psi_{8\text{phase}} \cdot \kappa_{\text{crit}}}{\sqrt{1 - (v/c)^2}} \, dt}
+\end{equation}
+
+where $\Psi_{8\text{phase}} = \sum_{k=0}^{7} A_k e^{i(\omega t + \theta_k)}$ is the collective state of the 8 phase fronts, with $\theta_k = k \times 43.515^\circ$.
+
+\subsection{The Causal Overflow}
+
+Numerical evaluation reveals that the operational cycle spans $8 \times 43.515^\circ = 348.12^\circ$, not the classical $360^\circ$. The deficit:
+
+\begin{equation}
+    \boxed{\varepsilon = 360^\circ - 348.12^\circ = 11.88^\circ \quad \Rightarrow \quad \varepsilon_{\text{frac}} = 0.0330 = 3.3\% = 1 - k_{\text{early}}}
+\end{equation}
+
+is the \textbf{causal overflow}: the fraction of phase space that cannot be coherently integrated within a single cycle. This energy is expended to sustain cosmic expansion. The temporal difference per cycle is $176{,}122$ ns at $f_{\text{base}} = 187.37$ Hz, corresponding exactly to $1 - k_{\text{early}}$.
+
+The $M_p$ ratio between the UAT and classical cycles is approximately $2.54$, indicating enhanced moment accumulation due to the non-Euclidean phase geometry. The relativistic correction is negligible ($\gamma \approx 1$, with $v/c \approx 2.84 \times 10^{-9}$).
+
+\subsection{Connection to the 7\% Margin}
+
+The causal overflow ($3.3\%$) is doubled by the quadratic scaling of the double-well potential $V(\phi) \propto \phi^4$ to yield the thermal calibration margin:
+
+\begin{equation}
+    2 \times 3.3\% = 6.6\% \approx 7\% = \phi_*/\eta
+\end{equation}
+
+%=====================================================================
+\section{Laboratory Validation: The 8-Coil Interferometer}
+%=====================================================================
+
+\subsection{The Force Metric}
+
+The force metric $R_{\text{geom}} = 0.279182$ is derived from the 8-phasor sum with step $\Delta\theta = 45^\circ \times k_{\text{early}} = 43.515^\circ$:
+
+\begin{equation}
+    R_{\text{geom}} = \left| \sum_{k=0}^{7} e^{i k \Delta\theta} \right| = \frac{\sin(8 \times 43.515^\circ / 2)}{\sin(43.515^\circ / 2)} = 0.279182
+\end{equation}
+
+This value agrees with the experimentally measured amplitude in an 8-coil phase interferometer ($0.2792 \pm 0.0005$) \cite{uat}.
+
+\subsection{Monte Carlo Validation}
+
+A Monte Carlo simulation with $10{,}000$ iterations tested the null hypothesis that the observed residual arises from random thermal phase jitter (Gaussian noise with $\sigma = 3^\circ$ added to the classical $45^\circ$ step). The results are presented in Table \ref{tab:montecarlo}.
+
+\begin{table}[H]
+    \centering
+    \caption{Monte Carlo validation of the force metric.}
+    \label{tab:montecarlo}
+    \begin{tabular}{l c}
+        \toprule
+        \textbf{Statistic} & \textbf{Value} \\
+        \midrule
+        Simulations & $10{,}000$ \\
+        Null mean amplitude & $0.0164$ \\
+        Null standard deviation & $0.0085$ \\
+        Maximum null amplitude & $0.0588$ \\
+        Observed amplitude ($R_{\text{geom}}$) & $0.2791$ \\
+        \textbf{p-value} & $\mathbf{< 0.001}$ \\
+        \textbf{Ratio observed/maximum null} & $\mathbf{4.7\times}$ \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+The null hypothesis is decisively rejected. The observed residual cannot be explained by thermal noise. It requires a geometric explanation, which the UAT framework provides.
+
+%=====================================================================
+\section{Falsifiable Predictions}
+%=====================================================================
+
+The framework makes the following specific, testable predictions:
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Three-depth experiment:} A differential measurement with three optical clocks at depths of $0$, $1000$, and $3000$ meters, with timing photons traversing the water column, should detect a residual of $5.16$ ns between $1000$ m and $3000$ m, with an SNR $> 10^6$ after 1 hour of integration \cite{three_depth}. A null result would constrain or refute the causal friction coefficient $\kappa = 0.2791$ ns/mm.
+    
+    \item \textbf{Causal overflow timing:} At the base frequency $f_{\text{base}} = 187.37$ Hz, each operational cycle should exhibit a timing discrepancy of $176{,}122$ ns relative to the classical expectation. This is measurable with current optical clock technology.
+    
+    \item \textbf{8-coil replication:} Any 8-element phase-coherent array operated at the UAT step angle of $43.515^\circ$ should produce a normalized residual amplitude of $0.2791$, independent of the physical substrate (copper coils, optical fibers, acoustic resonators).
+    
+    \item \textbf{Euclid/Roman/DESI-2:} The UAT prediction $\Omega_\Lambda \approx 0.6953$ is systematically higher than the $\Lambda$CDM value ($\sim 0.685$) by approximately $0.01$. Stage IV surveys with projected precision $\sigma(\Omega_m) \sim 0.003$ should be able to distinguish between the two models.
+\end{enumerate}
+
+%=====================================================================
+\section{Limitations}
+%=====================================================================
+
+We explicitly acknowledge the following limitations:
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{The 7\% margin is an empirically constrained parameter, not a derived constant.} It is the single free parameter of the framework. Its value is inferred from observation, not from first principles.
+    \item \textbf{The UAT/UCP framework is not part of mainstream physics.} Its constants do not appear in standard references (CODATA, NIST) and it has not undergone peer review in high-impact journals.
+    \item \textbf{The framework does not extend to particle physics.} A systematic numerical exploration found no structural connection between UAT/UCP constants and Standard Model constants ($\alpha$, $\sin^2\theta_W$, $\alpha_s$) \cite{limitations_quantum}.
+    \item \textbf{The $M_p$ equation is phenomenological.} It is motivated by the UAT Lagrangian through Noether's theorem, but a rigorous derivation remains incomplete.
+    \item \textbf{Independent experimental validation is pending.} The 8-coil measurement and the Monte Carlo simulation were performed by the author. Replication by an independent laboratory is essential.
+\end{enumerate}
+
+%=====================================================================
+\section{Conclusion}
+%=====================================================================
+
+The UAT/UCP framework is a phenomenological model that addresses the Hubble tension and the cosmological constant problem through a single mechanism: the quantum brake. With one free parameter —the 7\% thermal calibration margin— it produces a self-consistent set of constants that yield $H_0 = 73.0$ km/s/Mpc, $\Lambda = 2.50 \times 10^{-122} \, M_{\text{Pl}}^4$, and a superior fit to BAO data ($\chi^2 = 48.7$ vs.\ $\chi^2 = 87.1$ for $\Lambda$CDM).
+
+The dynamic extension —causal membrane dynamics— reveals that the universe operates on a truncated phase cycle, expending $3.3\%$ of its energy per cycle on expansion. The force metric $R_{\text{geom}} = 0.2791$ has been validated in the laboratory and confirmed non-random by Monte Carlo simulation ($p < 0.001$).
+
+The framework makes specific, falsifiable predictions. The three-depth experiment, the causal overflow timing measurement, and the comparison with Stage IV survey data will determine whether the UAT/UCP framework describes physical reality or is an internally consistent but ultimately incorrect model.
+
+\begin{center}
+\boxed{\text{The framework is coherent. The predictions are specific.}}\\[0.2cm]
+\boxed{\text{Experiment will decide.}}
+\end{center}
+
+%=====================================================================
+\begin{thebibliography}{99}
+%=====================================================================
+
+\bibitem{uat}
+M.~A.~Percudani, \textit{Universal Applied Time (UAT/UCP): A Fundamental Theory of Cosmology from First Principles}, Zenodo, 2024. DOI: \texttt{10.5281/zenodo.17729221}.
+
+\bibitem{ucp}
+M.~A.~Percudani, \textit{The Causal Coherence Constant $\kappa_{\text{crit}}$: A Fundamental Limit on Retrocausal Influence}, Zenodo, 2024. DOI: \texttt{10.5281/zenodo.18210808}.
+
+\bibitem{cosmological_constant}
+M.~A.~Percudani, \textit{First-Principles Resolution of the Cosmological Constant Problem}, Zenodo, 2025. DOI: \texttt{10.5281/zenodo.21109424}.
+
+\bibitem{seven_percent}
+M.~A.~Percudani, \textit{On the Nature of the 7\% Thermal Calibration Margin}, Zenodo, 2025. DOI: \texttt{10.5281/zenodo.21211964}.
+
+\bibitem{three_depth}
+M.~A.~Percudani, \textit{On the Possible Influence of the Material Medium on Local Time}, Zenodo, 2025. DOI: \texttt{10.5281/zenodo.21197996}.
+
+\bibitem{membrane}
+M.~A.~Percudani, \textit{Causal Membrane Dynamics and the 3.3\% Overflow}, Zenodo, 2025. DOI to be assigned.
+
+\bibitem{limitations_quantum}
+M.~A.~Percudani, \textit{Limitations of the UAT/UCP Framework in the Quantum Domain}, Zenodo, 2025. DOI to be assigned.
+
+\bibitem{planck2018}
+Planck Collaboration, \textit{Planck 2018 results. VI. Cosmological parameters}, A\&A, 641, A6 (2020).
+
+\bibitem{riess2022}
+A.~G.~Riess et al., \textit{A Comprehensive Measurement of the Local Value of the Hubble Constant}, ApJ, 934, L7 (2022).
+
+\bibitem{desi2024}
+DESI Collaboration, \textit{DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations}, arXiv:2404.03002 (2024).
+
+\end{thebibliography}
+
+\vspace{0.3cm}
+\begin{center}
+\rule{0.5\textwidth}{0.5pt}\\[0.2cm]
+\textit{Synthesis Document — \today}\\
+\textit{This document unifies all UAT/UCP results in cosmology.}\\
+\textit{It is intended as a reference for researchers evaluating the framework.}\\[0.2cm]
+\textbf{Document DOI:10.5281/zenodo.21313468}
+\end{center}
+
+\end{document}
